@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Segoe UI,Arial,sans-serif">
+<title>UART transmitter state diagram</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="900" height="300" fill="#fff"/>
+<g fill="#eaf1fb" stroke="#1f4e8c" stroke-width="2">
+<rect x="20" y="100" width="150" height="70" rx="10"/><rect x="265" y="100" width="150" height="70" rx="10"/>
+<rect x="505" y="100" width="150" height="70" rx="10"/><rect x="735" y="100" width="150" height="70" rx="10"/></g>
+<g text-anchor="middle" fill="#1a1a1a"><g font-size="18" font-weight="600"><text x="95" y="130">IDLE</text><text x="340" y="130">START</text><text x="580" y="130">DATA</text><text x="810" y="130">STOP</text></g>
+<g font-size="13" fill="#444"><text x="95" y="152">tx = 1, busy = 0</text><text x="340" y="152">tx = 0, busy = 1</text><text x="580" y="152">tx = data bit, busy = 1</text><text x="810" y="152">tx = 1, busy = 1</text></g></g>
+<g stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M170 135H261"/><path d="M415 135H501"/><path d="M655 135H731"/><path d="M550 100C540 45 620 45 610 97"/><path d="M810 170V235H95V174"/></g>
+<g font-size="13" text-anchor="middle" fill="#1a1a1a"><text x="216" y="124">start = 1</text><text x="458" y="124">bit done</text><text x="693" y="108">8th bit</text><text x="693" y="124">done</text><text x="580" y="46">bit done, more bits left</text><text x="455" y="228">bit done</text></g>
+<text x="20" y="275" font-size="13" fill="#555">A bit is done after 192 clocks at 9,600 baud or 16 at 115,200. Reset returns to IDLE from any state.</text>
+</svg>

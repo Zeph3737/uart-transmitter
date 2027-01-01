@@ -1,0 +1,6 @@
+# Private notes
+LEARN-LATER.md
+
+# Test builds
+*.vvp
+__pycache__/
